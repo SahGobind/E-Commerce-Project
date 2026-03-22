@@ -49,12 +49,6 @@ Install these before running the project:
 
 4. Create backend/.env file:
 
-   DBUSER=your_db_user
-   DB_PA_NAME=your_db_name
-   DB_SSWORD=your_db_password
-   DB_HOST=localhost
-   DB_PORT=5432
-
 5. Run migrations:
 
    python manage.py migrate
